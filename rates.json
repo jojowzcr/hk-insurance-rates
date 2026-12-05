@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "note": "数据来源:各保险公司官网汇率页(每日自动抓取)。单位 = 1 单位外币兑港元(HKD);日期以官网标注的生效/更新日为准。",
   "companies": {
     "友邦 AIA": {
       "zh": "友邦",
       "en": "AIA",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://www.aia.com.hk/zh-hk/help-and-support/individuals/exchange-rates.html",
       "cur": {
         "HKD": 1,
@@ -23,41 +23,41 @@
         "EUR": 8.4759,
         "JPY": 0.0487
       },
-      "lastChecked": "2026-12-04 01:58 UTC",
+      "lastChecked": "2026-12-05 08:59 UTC",
       "dateSource": "official_effective"
     },
     "保诚 Prudential": {
       "zh": "保诚",
       "en": "Prudential",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://www.prudential.com.hk/en/claims-and-services/policy-payment/exchange-rates/",
       "cur": {
         "HKD": 1,
-        "USD": 7.8402,
-        "AUD": 5.3479,
-        "CAD": 5.6645,
-        "GBP": 10.4852,
-        "CNY": 1.2117
+        "USD": 7.8415,
+        "AUD": 5.3381,
+        "CAD": 5.6506,
+        "GBP": 10.4527,
+        "CNY": 1.2114
       },
-      "lastChecked": "2026-12-04 01:58 UTC",
+      "lastChecked": "2026-12-05 08:59 UTC",
       "dateSource": "official_effective"
     },
     "宏利 Manulife": {
       "zh": "宏利",
       "en": "Manulife",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://www.manulife.com.hk/zh-hk/individual/services/premium-exchange-rate.html",
       "cur": {
         "HKD": 1,
-        "USD": 7.8344,
-        "CNY": 1.1902,
-        "CAD": 5.5453,
-        "GBP": 10.2573,
-        "AUD": 5.2353,
-        "SGD": 6.0761,
+        "USD": 7.8353,
+        "CNY": 1.1903,
+        "CAD": 5.5308,
+        "GBP": 10.227,
+        "AUD": 5.2264,
+        "SGD": 6.0758,
         "MOP": 0.9699
       },
-      "lastChecked": "2026-12-04 01:58 UTC",
+      "lastChecked": "2026-12-05 08:59 UTC",
       "dateSource": "official_effective",
       "source": "https://www.manulife.com.hk/zh-hk/individual/services/premium-exchange-rate.html",
       "fetchChannel": "jina-reader"
@@ -65,7 +65,7 @@
     "富卫 FWD": {
       "zh": "富卫",
       "en": "FWD",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://www.fwd.com.hk/zh/support/exchange-rate/",
       "cur": {
         "HKD": 1,
@@ -77,46 +77,46 @@
         "SGD": 6.117,
         "USD": 7.85
       },
-      "lastChecked": "2026-12-04 01:58 UTC",
+      "lastChecked": "2026-12-05 08:59 UTC",
       "dateSource": "official_effective"
     },
     "永明 Sun Life": {
       "zh": "永明",
       "en": "Sun Life",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://www.sunlife.com.hk/zh-hant/client-support/exchange-rates/",
       "cur": {
         "HKD": 1,
         "USD": 7.8,
-        "CAD": 5.465,
-        "GBP": 10.128,
-        "AUD": 5.168,
+        "CAD": 5.45,
+        "GBP": 10.087,
+        "AUD": 5.154,
         "CNY": 1.169,
-        "CHF": 9.18,
-        "EUR": 8.438,
-        "SGD": 6.035,
+        "CHF": 9.132,
+        "EUR": 8.414,
+        "SGD": 6.03,
         "AED": 2.128
       },
-      "lastChecked": "2026-12-04 01:58 UTC",
+      "lastChecked": "2026-12-05 08:59 UTC",
       "note": "美元汇率为永明长期固定值",
       "dateSource": "official_effective"
     },
     "周大福人寿 CTF Life": {
       "zh": "周大福人寿",
       "en": "CTF Life",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://www.ctflife.com.hk/tc/support/exchange-rate",
       "cur": {
         "HKD": 1,
-        "USD": 7.851022,
-        "CNY": 1.182929,
-        "GBP": 10.236842,
-        "AUD": 5.23529,
-        "EUR": 8.540566,
-        "SGD": 6.073,
-        "CAD": 5.533284
+        "USD": 7.85072,
+        "CNY": 1.181149,
+        "GBP": 10.207615,
+        "AUD": 5.193926,
+        "EUR": 8.52928,
+        "SGD": 6.063,
+        "CAD": 5.529413
       },
-      "lastChecked": "2026-12-04 01:58 UTC",
+      "lastChecked": "2026-12-05 08:59 UTC",
       "dateSource": "official_effective"
     },
     "中国人寿(海外) China Life": {
@@ -142,14 +142,14 @@
     "中国太平(香港) China Taiping": {
       "zh": "中国太平(香港)",
       "en": "China Taiping",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "url": "https://tplhk.cntaiping.com/customer-dhl/",
       "cur": {
         "HKD": 1,
         "USD": 7.8736,
         "CNY": 1.1904
       },
-      "lastChecked": "2026-12-04 01:58 UTC",
+      "lastChecked": "2026-12-05 09:00 UTC",
       "dateSource": "official_effective",
       "source": "https://tplhk.cntaiping.com/customer-dhl/",
       "fetchChannel": "jina-reader"
@@ -171,27 +171,27 @@
         "SGD": 6.07965,
         "CNY": 1.18268
       },
-      "lastChecked": "2026-12-04 01:58 UTC",
+      "lastChecked": "2026-12-05 08:59 UTC",
       "dateSource": "official_effective"
     },
     "万通 YF Life": {
       "zh": "万通",
       "en": "YF Life",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "url": "https://www.yflife.com/tc/support/exchange-rates/",
       "cur": {
         "HKD": 1,
         "USD": 7.8442,
-        "CNY": 1.18,
-        "EUR": 8.5126,
-        "GBP": 10.1984,
-        "AUD": 5.2162,
-        "CAD": 5.5147,
-        "SGD": 6.0667,
-        "CHF": 9.2505,
+        "CNY": 1.1776,
+        "EUR": 8.497,
+        "GBP": 10.1668,
+        "AUD": 5.1705,
+        "CAD": 5.5091,
+        "SGD": 6.0535,
+        "CHF": 9.2033,
         "MOP": 0.972
       },
-      "lastChecked": "2026-12-04 01:58 UTC",
+      "lastChecked": "2026-12-05 08:59 UTC",
       "dateSource": "official_effective"
     }
   }
